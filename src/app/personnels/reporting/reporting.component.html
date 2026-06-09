@@ -14,7 +14,7 @@
         <div class="col-md-3">
           <label class="form-label">Service</label>
           <select class="form-select" [(ngModel)]="selectedEntite" (change)="onEntiteChange()">
-            <option value="">Toutes les entités</option>
+            <option value="">Toutes les services</option>
             <option *ngFor="let entite of entites" [value]="entite">{{ entite }}</option>
           </select>
         </div>

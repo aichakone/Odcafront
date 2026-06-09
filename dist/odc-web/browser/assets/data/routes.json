@@ -12,7 +12,7 @@
     },
     {
       "path": "/entite",
-      "title": "DCIRE",
+      "title": "Direction",
       "iconType": "feather",
       "icon": "layers",
       "class": "",
@@ -76,6 +76,13 @@
           "submenu": [],
           "roles": ["PERSONNEL", "SUPERADMIN"]
         },
+
+        {
+          "path": "/activite",
+          "title": "Liste Activités",
+          "submenu": [],
+          "roles": ["PERSONNEL", "SUPERADMIN"]
+        },
         {
           "path": "/typeActivite",
           "title": "Type Activité",
@@ -94,12 +101,7 @@
           "submenu": [],
           "roles": ["PERSONNEL", "SUPERADMIN"]
         },
-        {
-          "path": "/activite",
-          "title": "Liste Activités",
-          "submenu": [],
-          "roles": ["PERSONNEL", "SUPERADMIN"]
-        },
+        
         {
           "path": "/salle",
           "title": "Salle",

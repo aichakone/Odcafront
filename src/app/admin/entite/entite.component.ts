@@ -107,6 +107,7 @@ export class EntiteComponent {
 
   // Construire l'URL complète du logo
   getLogoUrl(logoPath: string | null | undefined): string {
+    return logoPath;
     if (!logoPath) {
       return '';
     }

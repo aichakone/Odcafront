@@ -49,9 +49,12 @@
         (click)="showDirectionServices(direction)"
         class="col"
       >
+      <!--    getLogoUrl(direction.logo)" -->
         <div class="card shadow-sm border-0 cursor-pointer transition-all duration-300 scale-100 hover:scale-105 hover:shadow-lg">
           <div class="position-relative overflow-hidden rounded-top">
+
             @if (getLogoUrl(direction.logo)) {
+              
               <img [src]="getLogoUrl(direction.logo)"
                    alt="{{ direction.nom }}"
                    class="card-img-top w-100"
@@ -102,7 +105,7 @@
         <div class="card shadow-sm border-0 cursor-pointer transition-all duration-300 scale-100 hover:scale-105 hover:shadow-lg">
           <div class="position-relative overflow-hidden rounded-top">
             @if (getLogoUrl(service.logo)) {
-              <img [src]="getLogoUrl(service.logo)"
+              <img src="https://drive.google.com/thumbnail?id=1MP3GAk5MmKU0__CmX_4q8D56XFQ4IpH7"
                    alt="{{ service.nom }}"
                    class="card-img-top w-100"
                    style="height: 16rem; object-fit: cover;"
